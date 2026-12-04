@@ -4,6 +4,6 @@ Static landing page for a luxury property developer. Plain HTML and CSS, no buil
 
 - `index.html` — the page
 - `styles.css` — styling
-- `images/` — AI-generated property photography
+- `images/` — AI-generated property photography (hero, three properties, interior, detail, aerial, pool)
 
 Deploy on Vercel: import the repo, leave the framework preset as "Other", no build command, output directory `.`.

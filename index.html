@@ -11,11 +11,15 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="page">
-    <!-- Hero -->
-    <header class="hero">
-      <nav class="nav">
-        <a href="#" class="brand" aria-label="Verdant Estates home">
+
+  <!-- ================= HERO ================= -->
+  <header class="hero" id="top">
+    <img class="hero-image" src="images/hero.jpg" alt="Modern luxury villa with glass walls surrounded by trees at dusk" />
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <nav class="nav">
+      <div class="container nav-inner">
+        <a href="#top" class="brand" aria-label="Verdant Estates home">
           <svg class="brand-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
             <rect x="3" y="13" width="4" height="8" rx="1" fill="currentColor"/>
             <rect x="10" y="8" width="4" height="13" rx="1" fill="currentColor"/>
@@ -24,17 +28,20 @@
           <span>Verdant Estates</span>
         </a>
         <ul class="nav-links">
-          <li><a href="#">Home</a></li>
+          <li><a href="#top">Home</a></li>
           <li><a href="#philosophy">About</a></li>
           <li><a href="#properties">Properties</a></li>
           <li><a href="#developments">Developments</a></li>
+          <li><a href="#services">Services</a></li>
         </ul>
-        <a href="#contact" class="btn btn-primary btn-sm">Contact <span class="arrow" aria-hidden="true">→</span></a>
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Contact <span class="arrow" aria-hidden="true">→</span></a>
         <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
-      </nav>
+      </div>
+    </nav>
 
+    <div class="container hero-body">
       <div class="hero-content">
         <p class="eyebrow">Beyond Ordinary Living</p>
         <h1>Spaces Designed<br>For Extraordinary<br>Living.</h1>
@@ -45,18 +52,18 @@
         </div>
       </div>
 
-      <img class="hero-image" src="images/hero.jpg" alt="Modern luxury villa with glass walls surrounded by trees at dusk" />
-
       <ul class="hero-stats">
         <li><span class="num">#01</span><span class="label">Luxury Residences</span></li>
         <li><span class="num">#02</span><span class="label">Property Development</span></li>
         <li><span class="num">#03</span><span class="label">Investment Properties</span></li>
         <li><span class="num">#04</span><span class="label">Architectural Excellence</span></li>
       </ul>
-    </header>
+    </div>
+  </header>
 
-    <!-- Partners -->
-    <section class="partners" aria-label="Partners">
+  <!-- ================= PARTNERS ================= -->
+  <section class="partners" aria-label="Partners">
+    <div class="container partners-inner">
       <p class="partners-title">Built on Trust.<br> Defined by Excellence.</p>
       <div class="partners-divider" aria-hidden="true"></div>
       <ul class="partner-logos">
@@ -77,84 +84,296 @@
           <span><b>Meridian</b>Holdings</span>
         </li>
       </ul>
-    </section>
+    </div>
+  </section>
 
-    <!-- Philosophy -->
-    <section class="philosophy" id="philosophy">
-      <div class="philosophy-left">
+  <!-- ================= PHILOSOPHY ================= -->
+  <section class="philosophy section" id="philosophy">
+    <div class="container two-col">
+      <div>
         <p class="section-label">Our Philosophy</p>
         <h2>Thoughtful Design.<br>Exceptional Locations.<br>Lasting Value.</h2>
       </div>
       <div class="philosophy-right">
         <p class="philosophy-text">From selecting exceptional locations to delivering thoughtfully designed developments, we create spaces that bring long-term value and elevated living together.</p>
         <p class="philosophy-note">Where vision meets investment.</p>
-        <a href="#developments" class="btn btn-primary">Explore Our Approach <span class="arrow" aria-hidden="true">→</span></a>
+        <a href="#process" class="btn btn-primary">Explore Our Approach <span class="arrow" aria-hidden="true">→</span></a>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- Properties -->
-    <section class="properties" id="properties">
-      <article class="card">
-        <img src="images/property-1.jpg" alt="The Verdant Residence, a contemporary private home with stone and glass facade" loading="lazy" />
-        <div class="card-body">
-          <p class="card-location"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1a3.5 3.5 0 0 0-3.5 3.5C2.5 7 6 11 6 11s3.5-4 3.5-6.5A3.5 3.5 0 0 0 6 1zm0 5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z" fill="currentColor"/></svg> Islamabad</p>
-          <div class="card-row">
-            <div>
-              <h3>The Verdant Residence</h3>
-              <p>Contemporary Private Residence</p>
-            </div>
-            <a href="#" class="card-link" aria-label="View The Verdant Residence">→</a>
-          </div>
+  <!-- ================= FEATURED PROPERTIES ================= -->
+  <section class="properties section-tight" id="properties">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="section-label">Featured Properties</p>
+          <h2>Homes That Define<br>Their Surroundings.</h2>
         </div>
-      </article>
-      <article class="card">
-        <img src="images/property-2.jpg" alt="The Grand Estates, a row of modern white townhouses with landscaped gardens" loading="lazy" />
-        <div class="card-body">
-          <p class="card-location"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1a3.5 3.5 0 0 0-3.5 3.5C2.5 7 6 11 6 11s3.5-4 3.5-6.5A3.5 3.5 0 0 0 6 1zm0 5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z" fill="currentColor"/></svg> Lahore</p>
-          <div class="card-row">
-            <div>
-              <h3>The Grand Estates</h3>
-              <p>Luxury Residential Development</p>
+        <a href="#contact" class="btn btn-outline">View All Properties</a>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <img src="images/property-1.jpg" alt="The Verdant Residence, a contemporary private home with stone and glass facade" loading="lazy" />
+          <div class="card-body">
+            <p class="card-location"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1a3.5 3.5 0 0 0-3.5 3.5C2.5 7 6 11 6 11s3.5-4 3.5-6.5A3.5 3.5 0 0 0 6 1zm0 5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z" fill="currentColor"/></svg> Islamabad</p>
+            <div class="card-row">
+              <div><h3>The Verdant Residence</h3><p>Contemporary Private Residence</p></div>
+              <a href="#contact" class="card-link" aria-label="View The Verdant Residence">→</a>
             </div>
-            <a href="#" class="card-link" aria-label="View The Grand Estates">→</a>
           </div>
-        </div>
-      </article>
-      <article class="card">
-        <img src="images/property-3.jpg" alt="The Woodland Retreat, a modern glass cabin in a pine forest" loading="lazy" />
-        <div class="card-body">
-          <p class="card-location"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1a3.5 3.5 0 0 0-3.5 3.5C2.5 7 6 11 6 11s3.5-4 3.5-6.5A3.5 3.5 0 0 0 6 1zm0 5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z" fill="currentColor"/></svg> Murree</p>
-          <div class="card-row">
-            <div>
-              <h3>The Woodland Retreat</h3>
-              <p>Modern Countryside Living</p>
+        </article>
+        <article class="card">
+          <img src="images/property-2.jpg" alt="The Grand Estates, a row of modern white townhouses with landscaped gardens" loading="lazy" />
+          <div class="card-body">
+            <p class="card-location"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1a3.5 3.5 0 0 0-3.5 3.5C2.5 7 6 11 6 11s3.5-4 3.5-6.5A3.5 3.5 0 0 0 6 1zm0 5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z" fill="currentColor"/></svg> Lahore</p>
+            <div class="card-row">
+              <div><h3>The Grand Estates</h3><p>Luxury Residential Development</p></div>
+              <a href="#contact" class="card-link" aria-label="View The Grand Estates">→</a>
             </div>
-            <a href="#" class="card-link" aria-label="View The Woodland Retreat">→</a>
           </div>
-        </div>
-      </article>
-    </section>
+        </article>
+        <article class="card">
+          <img src="images/property-3.jpg" alt="The Woodland Retreat, a modern glass cabin in a pine forest" loading="lazy" />
+          <div class="card-body">
+            <p class="card-location"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1a3.5 3.5 0 0 0-3.5 3.5C2.5 7 6 11 6 11s3.5-4 3.5-6.5A3.5 3.5 0 0 0 6 1zm0 5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z" fill="currentColor"/></svg> Murree</p>
+            <div class="card-row">
+              <div><h3>The Woodland Retreat</h3><p>Modern Countryside Living</p></div>
+              <a href="#contact" class="card-link" aria-label="View The Woodland Retreat">→</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 
-    <!-- Developments / Contact -->
-    <section class="cta" id="developments">
+  <!-- ================= NUMBERS ================= -->
+  <section class="numbers" aria-label="Key figures">
+    <div class="container numbers-grid">
+      <div><span class="big">25<em>+</em></span><span class="small">Years of Development</span></div>
+      <div><span class="big">140<em>+</em></span><span class="small">Completed Projects</span></div>
+      <div><span class="big">3.2<em>M</em></span><span class="small">Sq. Ft. Delivered</span></div>
+      <div><span class="big">98<em>%</em></span><span class="small">Client Satisfaction</span></div>
+    </div>
+  </section>
+
+  <!-- ================= SERVICES ================= -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="section-label">What We Do</p>
+          <h2>Four Pillars of<br>Exceptional Living.</h2>
+        </div>
+        <p class="section-intro">Every project moves through the same disciplined lens, from land acquisition to the final handover of keys.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service">
+          <span class="service-num">#01</span>
+          <svg class="service-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M4 16L16 5l12 11M8 13v13h16V13" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M13 26v-7h6v7" stroke="currentColor" stroke-width="1.6"/></svg>
+          <h3>Luxury Residences</h3>
+          <p>Bespoke private homes shaped around how you live, crafted with premium materials and uncompromising detail.</p>
+          <a href="#contact" class="text-link">Learn more <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="service">
+          <span class="service-num">#02</span>
+          <svg class="service-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M4 27h24M7 27V11l7-4v20M14 27V7l11 5v15" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          <h3>Property Development</h3>
+          <p>Master-planned communities and residential developments delivered end to end, on schedule and to specification.</p>
+          <a href="#contact" class="text-link">Learn more <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="service">
+          <span class="service-num">#03</span>
+          <svg class="service-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M4 24l8-8 5 5 11-12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 9h7v7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Investment Properties</h3>
+          <p>Carefully selected assets in high-growth locations, structured for strong yields and long-term capital appreciation.</p>
+          <a href="#contact" class="text-link">Learn more <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="service">
+          <span class="service-num">#04</span>
+          <svg class="service-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M5 27L16 5l11 22M9.5 18h13" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          <h3>Architectural Excellence</h3>
+          <p>Partnerships with award-winning architects to create buildings that are as enduring as they are beautiful.</p>
+          <a href="#contact" class="text-link">Learn more <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SHOWCASE ================= -->
+  <section class="showcase section" id="developments">
+    <div class="container two-col showcase-inner">
+      <div class="showcase-media">
+        <img src="images/interior.jpg" alt="Luxury living room with floor-to-ceiling glass looking onto a garden" loading="lazy" />
+        <img class="showcase-detail" src="images/detail.jpg" alt="Detail of stone cladding meeting a glass wall" loading="lazy" />
+      </div>
+      <div class="showcase-copy">
+        <p class="section-label">Current Development</p>
+        <h2>The Verdant<br>Collection.</h2>
+        <p class="philosophy-text">Twelve private residences set within a mature woodland estate, each positioned to capture light, privacy and uninterrupted views of the landscape.</p>
+        <ul class="feature-list">
+          <li><span>Plots</span><strong>12 residences from 1.2 acres</strong></li>
+          <li><span>Design</span><strong>Glass, stone &amp; timber construction</strong></li>
+          <li><span>Completion</span><strong>Phase one handover Q4 2027</strong></li>
+          <li><span>Status</span><strong>Now accepting reservations</strong></li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">Request the Brochure <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROCESS ================= -->
+  <section class="process section" id="process">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="section-label">Our Approach</p>
+          <h2>From Vision<br>To Handover.</h2>
+        </div>
+        <p class="section-intro">A clear, four-stage process keeps every development transparent, from the first conversation to the day you move in.</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <span class="step-num">01</span>
+          <h3>Discover</h3>
+          <p>We identify exceptional land in locations with strong fundamentals, natural beauty and long-term growth.</p>
+        </li>
+        <li>
+          <span class="step-num">02</span>
+          <h3>Design</h3>
+          <p>Our architects and planners shape each site around light, privacy and the way people actually live.</p>
+        </li>
+        <li>
+          <span class="step-num">03</span>
+          <h3>Build</h3>
+          <p>Trusted construction partners deliver to exacting standards with rigorous quality control at every stage.</p>
+        </li>
+        <li>
+          <span class="step-num">04</span>
+          <h3>Deliver</h3>
+          <p>A seamless handover, followed by continued support so your property keeps performing for years to come.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ================= AERIAL BAND ================= -->
+  <section class="band" aria-label="Aerial view of a Verdant Estates development">
+    <img src="images/aerial.jpg" alt="Aerial view of a gated residential development at dusk" loading="lazy" />
+    <div class="band-overlay" aria-hidden="true"></div>
+    <div class="container band-copy">
+      <p class="eyebrow">Master-Planned Communities</p>
+      <h2>Designed To Be<br>Lived In For Generations.</h2>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS ================= -->
+  <section class="testimonials section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="section-label">Client Stories</p>
+          <h2>Trusted By Those<br>Who Expect More.</h2>
+        </div>
+      </div>
+      <div class="quote-grid">
+        <blockquote class="quote">
+          <p>“From the first site visit to handover, every detail was handled with care. Our home is exactly what we imagined, and then some.”</p>
+          <footer><strong>Ayesha &amp; Omar Siddiqui</strong><span>Homeowners, The Verdant Residence</span></footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“Verdant delivered on time, on budget, and with a level of finish that has set a new benchmark for our portfolio.”</p>
+          <footer><strong>Daniel Reyes</strong><span>Director, Meridian Holdings</span></footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“A rare combination of design sensibility and commercial discipline. The returns have exceeded every projection.”</p>
+          <footer><strong>Hira Malik</strong><span>Private Investor</span></footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="contact section" id="contact">
+    <div class="container two-col contact-inner">
       <div>
-        <p class="section-label">Developments</p>
-        <h2>Ready to find your<br>extraordinary space?</h2>
+        <p class="section-label">Get In Touch</p>
+        <h2>Ready To Find Your<br>Extraordinary Space?</h2>
+        <p class="philosophy-text">Speak with our team about current and upcoming developments, private residences or investment opportunities.</p>
+        <ul class="contact-details">
+          <li><span>Email</span><a href="mailto:hello@verdantestates.com">hello@verdantestates.com</a></li>
+          <li><span>Phone</span><a href="tel:+920000000000">+92 (0) 00 000 0000</a></li>
+          <li><span>Office</span><p>Verdant House, Islamabad</p></li>
+        </ul>
       </div>
-      <div class="cta-right" id="contact">
-        <p>Speak with our team about current and upcoming developments.</p>
-        <a href="mailto:hello@verdantestates.com" class="btn btn-primary">Contact Us <span class="arrow" aria-hidden="true">→</span></a>
-      </div>
-    </section>
+      <form class="contact-form" action="mailto:hello@verdantestates.com" method="post" enctype="text/plain">
+        <div class="form-row">
+          <label>Full name<input type="text" name="name" placeholder="Your name" required /></label>
+          <label>Email<input type="email" name="email" placeholder="you@example.com" required /></label>
+        </div>
+        <label>Interested in
+          <select name="interest">
+            <option>Luxury Residences</option>
+            <option>Property Development</option>
+            <option>Investment Properties</option>
+            <option>Something else</option>
+          </select>
+        </label>
+        <label>Message<textarea name="message" rows="4" placeholder="Tell us a little about what you are looking for"></textarea></label>
+        <button type="submit" class="btn btn-primary">Send Enquiry <span class="arrow" aria-hidden="true">→</span></button>
+      </form>
+    </div>
+  </section>
 
-    <footer class="footer">
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <svg class="brand-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="3" y="13" width="4" height="8" rx="1" fill="currentColor"/>
+            <rect x="10" y="8" width="4" height="13" rx="1" fill="currentColor"/>
+            <rect x="17" y="3" width="4" height="18" rx="1" fill="currentColor"/>
+          </svg>
+          <span>Verdant Estates</span>
+        </a>
+        <p>Thoughtfully developed properties where architecture, location and lifestyle come together.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#philosophy">About</a></li>
+          <li><a href="#process">Our Approach</a></li>
+          <li><a href="#contact">Careers</a></li>
+          <li><a href="#contact">Press</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Properties</h4>
+        <ul>
+          <li><a href="#properties">Residences</a></li>
+          <li><a href="#developments">Developments</a></li>
+          <li><a href="#services">Investments</a></li>
+          <li><a href="#contact">Brochures</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@verdantestates.com">hello@verdantestates.com</a></li>
+          <li><a href="tel:+920000000000">+92 (0) 00 000 0000</a></li>
+          <li>Verdant House, Islamabad</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
       <span>© <span id="year"></span> Verdant Estates. All rights reserved.</span>
       <ul>
         <li><a href="#">Privacy</a></li>
         <li><a href="#">Terms</a></li>
       </ul>
-    </footer>
-  </div>
+    </div>
+  </footer>
 
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
@@ -164,6 +383,15 @@
       const open = nav.classList.toggle('open');
       toggle.setAttribute('aria-expanded', open);
     });
+    nav.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => {
+      nav.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false');
+    }));
+    // subtle reveal on scroll
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    document.querySelectorAll('.card, .service, .steps li, .quote, .numbers-grid > div').forEach(el => { el.classList.add('reveal'); io.observe(el); });
   </script>
 </body>
 </html>
