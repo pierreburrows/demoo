@@ -33,6 +33,7 @@
           <li><a href="#properties">Properties</a></li>
           <li><a href="#developments">Developments</a></li>
           <li><a href="#services">Services</a></li>
+          <li><a href="#film">Film</a></li>
         </ul>
         <a href="#contact" class="btn btn-primary btn-sm nav-cta">Contact <span class="arrow" aria-hidden="true">→</span></a>
         <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
@@ -143,6 +144,34 @@
             </div>
           </div>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FILM ================= -->
+  <section class="film section" id="film">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="section-label">The Verdant Film</p>
+          <h2>Experience It<br>In Motion.</h2>
+        </div>
+        <p class="section-intro">A short film from our latest private residence. Light, landscape and architecture, as they are meant to be lived in.</p>
+      </div>
+      <div class="film-frame">
+        <video class="film-video" src="videos/verdant-film.mp4" poster="images/hero.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Cinematic film of a modern villa at dusk"></video>
+        <div class="film-shade" aria-hidden="true"></div>
+        <button class="film-toggle" type="button" aria-label="Pause film" aria-pressed="false">
+          <svg class="icon-pause" viewBox="0 0 20 20" aria-hidden="true"><rect x="5" y="4" width="3.5" height="12" rx="1" fill="currentColor"/><rect x="11.5" y="4" width="3.5" height="12" rx="1" fill="currentColor"/></svg>
+          <svg class="icon-play" viewBox="0 0 20 20" aria-hidden="true"><path d="M6 4.5v11l9-5.5z" fill="currentColor"/></svg>
+        </button>
+        <div class="film-caption">
+          <span class="film-tag">Short Film · 0:08</span>
+          <div>
+            <h3>The Verdant Residence</h3>
+            <p>Islamabad · Private Residence · Dusk</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -386,6 +415,24 @@
     nav.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => {
       nav.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false');
     }));
+    const film = document.querySelector('.film-video');
+    const filmToggle = document.querySelector('.film-toggle');
+    if (film && filmToggle) {
+      const sync = () => {
+        const paused = film.paused;
+        filmToggle.classList.toggle('is-paused', paused);
+        filmToggle.setAttribute('aria-label', paused ? 'Play film' : 'Pause film');
+        filmToggle.setAttribute('aria-pressed', String(paused));
+      };
+      filmToggle.addEventListener('click', () => { film.paused ? film.play() : film.pause(); });
+      film.addEventListener('play', sync); film.addEventListener('pause', sync); sync();
+      // only play while on screen
+      new IntersectionObserver((en) => en.forEach(e => {
+        if (e.isIntersecting) { if (!filmToggle.dataset.userPaused) film.play().catch(() => {}); }
+        else film.pause();
+      }), { threshold: 0.25 }).observe(film);
+      filmToggle.addEventListener('click', () => { filmToggle.dataset.userPaused = film.paused ? '1' : ''; });
+    }
     // subtle reveal on scroll
     const io = new IntersectionObserver((entries) => {
       entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
