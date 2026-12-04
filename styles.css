@@ -75,9 +75,8 @@ h2 { font-size: clamp(36px, 4.2vw, 60px); line-height: 1.04; }
 .hero-overlay {
   position: absolute; inset: 0; z-index: 1;
   background:
-    linear-gradient(180deg, rgba(20,86,54,0) 0%, rgba(20,86,54,0) 82%, rgba(15,22,19,1) 100%),
-    linear-gradient(90deg, rgba(20,86,54,.55) 0%, rgba(20,86,54,.35) 45%, rgba(20,86,54,.2) 100%),
-    rgba(20, 86, 54, .45);
+    linear-gradient(180deg, rgba(15,22,19,0) 0%, rgba(15,22,19,0) 86%, rgba(15,22,19,1) 100%),
+    linear-gradient(90deg, rgba(36,122,78,.72) 0%, rgba(36,122,78,.72) 46%, rgba(36,122,78,.1) 54%, rgba(36,122,78,.1) 100%);
 }
 .nav { position: relative; z-index: 3; padding-top: 28px; }
 .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
@@ -295,7 +294,7 @@ h2 { font-size: clamp(36px, 4.2vw, 60px); line-height: 1.04; }
 }
 @media (max-width: 900px) {
   .hero-image { object-position: 60% center; }
-  .hero-overlay { background: linear-gradient(180deg, rgba(20,86,54,0) 0%, rgba(20,86,54,0) 80%, rgba(15,22,19,1) 100%), rgba(20,86,54,.7); }
+  .hero-overlay { background: linear-gradient(180deg, rgba(15,22,19,0) 0%, rgba(15,22,19,0) 84%, rgba(15,22,19,1) 100%), rgba(36,122,78,.55); }
   .hero-stats { grid-template-columns: repeat(2, 1fr); row-gap: 22px; }
   .hero-stats li:nth-child(3) { border-left: 0; padding-left: 0; }
   .partners-inner { grid-template-columns: 1fr; gap: 20px; }
